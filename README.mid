@@ -1,0 +1,16 @@
+# Technical Documentation Page
+
+This project is a CSS practice assignment inspired by a technical documentation page.
+
+## Features
+- Sidebar navigation
+- Multiple sections with documentation content
+- Responsive design
+- External CSS styling
+
+## How to Run
+1. Clone this repository
+2. Open `index.html` in your browser
+
+## Live Demo
+(If hosted on GitHub Pages, add the link here)
